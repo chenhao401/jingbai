@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0e">
+  <meta name="description" content="敬拜诗歌官方网址发布页：收藏本页防止失联，随时获取最新可用访问入口。">
+  <meta name="robots" content="noindex, nofollow">
+  <title>敬拜诗歌 · 网址发布页（防丢失）</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #08080b;
+      --card: #141419;
+      --card-warm: linear-gradient(155deg, #1e1913, #141419);
+      --border: #2b2b33;
+      --gold: #f2cf93;
+      --gold-soft: #f2cf9326;
+      --ink: #f7f4ee;
+      --muted: #a6a3ad;
+      --ok: #5cd69a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% -10%, #241d15 0%, var(--bg) 52%);
+      color: var(--ink);
+      font: 15px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif;
+    }
+    .wechat-bar {
+      display: none;
+      background: linear-gradient(90deg, #2e2212, #1e1914);
+      border-bottom: 1px solid #f2cf934a;
+      color: #fff4df;
+      padding: 12px 16px;
+      font-size: 13px;
+    }
+    .wechat-bar.is-visible { display: block; }
+    .wechat-bar-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .wechat-bar code {
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: #ffffff1f;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 36px 18px 56px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .hero {
+      text-align: center;
+      padding: 12px 0 4px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 12px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid #f2cf934d;
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
+    h1 {
+      margin: 12px 0 6px;
+      font-size: clamp(24px, 5vw, 32px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card-primary {
+      background: var(--card-warm);
+      border-color: #f2cf9344;
+    }
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .card-head h2 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 650;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: #ffffff12;
+      color: #d6d3dc;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .status-pill::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--ok);
+    }
+    .site-item {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 14px;
+      border-radius: 10px;
+      background: #0c0c10;
+      border: 1px solid #2a2a33;
+    }
+    .site-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .site-name {
+      font-weight: 650;
+      font-size: 15px;
+    }
+    .site-url {
+      color: var(--gold);
+      font: 14px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-all;
+      text-decoration: none;
+    }
+    .site-url:hover { text-decoration: underline; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 38px;
+      padding: 0 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      border: 1px solid transparent;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: #16120b;
+    }
+    .btn-primary:hover { background: #f8dcb0; }
+    .btn-secondary {
+      background: #ffffff12;
+      border-color: #ffffff26;
+      color: var(--ink);
+    }
+    .btn-secondary:hover { background: #ffffff1f; }
+    .tips {
+      margin: 0;
+      padding-left: 18px;
+      color: #c8c4cf;
+      font-size: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .tips strong { color: var(--ink); }
+    .toast {
+      min-height: 20px;
+      margin: 0;
+      font-size: 13px;
+      color: var(--gold);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <aside class="wechat-bar" id="wechat-bar" aria-label="微信浏览器提示">
+    <div class="wechat-bar-inner">
+      <span>↗ 检测到当前在微信内打开：请点击右上角 <code>···</code> 选择「在默认浏览器中打开」，再将本发布页加入收藏夹。</span>
+      <button type="button" class="btn btn-secondary" id="copy-self-wechat" style="min-height:30px;padding:0 12px;font-size:12px;">复制发布页地址</button>
+    </div>
+  </aside>
+
+  <main>
+    <header class="hero">
+      <span class="badge">永久防丢失入口</span>
+      <h1>敬拜诗歌 · 网址发布页</h1>
+      <p class="subtitle">请立即收藏当前页面。如主域名日后变更，最新可用地址将第一时间在此公布。</p>
+    </header>
+
+    <section class="card card-primary" aria-labelledby="active-sites-title">
+      <div class="card-head">
+        <h2 id="active-sites-title">当前可用地址</h2>
+        <span class="status-pill">持续更新</span>
+      </div>
+      <div id="site-list"></div>
+      <p class="toast" id="toast" role="status"></p>
+    </section>
+
+    <section class="card" aria-labelledby="bookmark-title">
+      <div class="card-head">
+        <h2 id="bookmark-title">如何收藏防丢失</h2>
+      </div>
+      <ul class="tips">
+        <li><strong>手机 Safari（iPhone / iPad）</strong>：点击底部「分享」按钮，选择「添加到书签」或「添加到主屏幕」。</li>
+        <li><strong>手机 Chrome / 夸克 / 系统浏览器</strong>：点击菜单「☆ 收藏」或「添加到桌面」。</li>
+        <li><strong>电脑浏览器</strong>：按 <strong>Ctrl + D</strong>（macOS 按 <strong>⌘ + D</strong>）收藏本发布页。</li>
+        <li><strong>听歌偏好同步</strong>：换设备或换域名访问时，可在站内右上角「我的」导入之前保存的 36 位特征码恢复「猜你喜欢」。</li>
+      </ul>
+      <div class="actions">
+        <button type="button" class="btn btn-secondary" id="copy-release-url">复制本发布页地址</button>
+      </div>
+    </section>
+
+    <footer>
+      <p>发布页地址：<span id="release-url-label">https://chenhao401.github.io/jingbai/</span></p>
+      <p>如遇访问异常，请尝试切换网络或使用系统默认浏览器打开。</p>
+    </footer>
+  </main>
+
+  <script>
+    const RELEASE_PAGE_URL = 'https://chenhao401.github.io/jingbai/';
+    const ADDRESSES = [
+      {
+        name: '敬拜诗歌 · 主站入口',
+        url: 'https://jingbai.org/',
+        note: '推荐优先访问，支持在线收听、歌谱查看与离线缓存',
+      },
+    ];
+
+    const toast = document.getElementById('toast');
+    const siteList = document.getElementById('site-list');
+    let toastTimer;
+
+    function showToast(text) {
+      clearTimeout(toastTimer);
+      toast.textContent = text;
+      toastTimer = setTimeout(() => { toast.textContent = ''; }, 3000);
+    }
+
+    async function copyText(text) {
+      if (navigator.clipboard?.writeText) {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch {}
+      }
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.append(area);
+      area.select();
+      const ok = document.execCommand('copy');
+      area.remove();
+      return ok;
+    }
+
+    for (const item of ADDRESSES) {
+      const box = document.createElement('div');
+      box.className = 'site-item';
+      box.innerHTML = `
+        <div class="site-row">
+          <span class="site-name"></span>
+          <a class="site-url" target="_blank" rel="noopener noreferrer"></a>
+        </div>
+        <div style="font-size:13px;color:#a6a3ad;"></div>
+        <div class="actions">
+          <a class="btn btn-primary" target="_blank" rel="noopener noreferrer">立即访问 ↗</a>
+          <button type="button" class="btn btn-secondary">复制网址</button>
+        </div>`;
+      box.querySelector('.site-name').textContent = item.name;
+      const urlLink = box.querySelector('.site-url');
+      urlLink.href = item.url;
+      urlLink.textContent = item.url;
+      box.children[1].textContent = item.note;
+      box.querySelector('.btn-primary').href = item.url;
+      box.querySelector('button').addEventListener('click', async () => {
+        showToast((await copyText(item.url)) ? '已复制：' + item.url : '复制失败，请长按上方网址手动复制。');
+      });
+      siteList.append(box);
+    }
+
+    document.getElementById('copy-release-url').addEventListener('click', async () => {
+      showToast((await copyText(RELEASE_PAGE_URL)) ? '已复制发布页地址，请粘贴到默认浏览器收藏。' : '复制失败，请手动复制浏览器地址栏。');
+    });
+
+    if (/\bMicroMessenger\b/i.test(navigator.userAgent)) {
+      document.getElementById('wechat-bar').classList.add('is-visible');
+      document.getElementById('copy-self-wechat').addEventListener('click', async () => {
+        showToast((await copyText(RELEASE_PAGE_URL)) ? '已复制发布页地址，请粘贴到默认浏览器打开。' : '请点击右上角在默认浏览器打开。');
+      });
+    }
+  </script>
+</body>
+</html>
